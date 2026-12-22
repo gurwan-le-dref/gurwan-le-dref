@@ -1,20 +1,25 @@
 # Gurwan Le Dref
 
-Ingénieur diplômé de l’ENIB, je cherche un premier poste en développement logiciel dans le Grand Ouest, en particulier autour de Brest ou Lorient.
+Ingénieur diplômé de l’ENIB, je cherche un premier CDI en développement logiciel dans le Grand Ouest, en particulier autour de Brest ou Lorient.
 
-Je travaille principalement en C# et TypeScript. J’aime partir d’un problème que je rencontre, comprendre pourquoi il se produit et en faire un cas de test.
+[Portfolio](https://gurwan-le-dref.pages.dev/) · [Expériences chez Thales, Arkema et Sanofi](https://gurwan-le-dref.pages.dev/parcours) · [Me contacter](https://gurwan-le-dref.pages.dev/contact)
 
-## Deux projets à essayer
+## Deux problèmes que j’ai voulu résoudre
 
-[![CI Lisible](https://github.com/gurwan-le-dref/Lisible/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/gurwan-le-dref/Lisible/actions/workflows/verify.yml) [![CI Blind Test](https://github.com/gurwan-le-dref/blind-test-multiplayer/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/gurwan-le-dref/blind-test-multiplayer/actions/workflows/verify.yml)
+### [Lisible](https://github.com/gurwan-le-dref/Lisible) · C# et ASP.NET Core
 
-- **[Lisible](https://github.com/gurwan-le-dref/Lisible)** · C# / ASP.NET Core<br>
-  Mon CV paraissait normal, mais certaines lignes apparaissaient deux fois à l’extraction. J’ai construit un outil local qui relie le texte extrait à sa position sur la page. [Essayer la démonstration](https://gurwan-le-dref.pages.dev/lisible)
-- **[Blind Test Multiplayer](https://github.com/gurwan-le-dref/blind-test-multiplayer)** · TypeScript / React / Node.js<br>
-  Comment reconnecter un joueur en pleine partie sans lui révéler les réponses des autres ? Le serveur gère les manches et décide des informations que chaque participant peut voir. [Découvrir le projet](https://gurwan-le-dref.pages.dev/blind-test)
+Sur mon CV, je voyais une fois « Expérience professionnelle ». Un logiciel le lisait six fois. J’ai créé Lisible pour retrouver chaque ligne extraite à son emplacement dans le PDF.
 
-## Du mobile à l’embarqué
+[Comparer le texte et la page sur un exemple](https://gurwan-le-dref.pages.dev/lisible#essayer)
 
-Je développe aussi en Kotlin avec [Breathe](https://gurwan-le-dref.pages.dev/breathe) et [Mahjong](https://gurwan-le-dref.pages.dev/mahjong). Avec [PlantSense](https://gurwan-le-dref.pages.dev/plantsense), je relie une sonde capacitive à un ESP32 et à une interface web locale.
+### [Blind Test Multiplayer](https://github.com/gurwan-le-dref/blind-test-multiplayer) · TypeScript, React et Node.js
 
-[Portfolio](https://gurwan-le-dref.pages.dev/) · [Parcours](https://gurwan-le-dref.pages.dev/parcours) · [Me contacter](https://gurwan-le-dref.pages.dev/contact)
+Quand un joueur perd sa connexion au milieu d’un morceau, comment lui rendre sa place sans dévoiler les réponses des autres ? Le serveur conserve l’état de la manche et transmet à chacun ce qu’il peut voir.
+
+[Voir une partie en vidéo](https://gurwan-le-dref.pages.dev/blind-test#demonstration)
+
+## Mobile et électronique
+
+- [PlantSense](https://gurwan-le-dref.pages.dev/plantsense) — lire les mesures d’une sonde capacitive sur une interface web hébergée par un ESP32.
+- [Breathe](https://gurwan-le-dref.pages.dev/breathe) — proposer une pause guidée sur Android.
+- [Mahjong](https://gurwan-le-dref.pages.dev/mahjong) — jouer sur tablette Android avec une interface tactile en Kotlin.
